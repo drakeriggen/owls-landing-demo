@@ -325,4 +325,7 @@ h2+p{margin-top:.7rem}
 }
 @media(max-width:47rem){.stars{display:none}}
 /* pages grow with their text, so nothing is cut off at in-between widths */
-.book{align-items:stretch}.leaf{overflow:clip}
+.book{align-items:stretch;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.book.solo,.book.single{grid-template-columns:minmax(0,1fr)}
+.leaf,.book.single .leaf{aspect-ratio:auto;min-width:0;min-height:clamp(34rem,56vw,41rem);overflow:clip}
+.leaf.cover,.book.single .leaf.cover{min-height:0}.leaf.cover svg{height:auto}
