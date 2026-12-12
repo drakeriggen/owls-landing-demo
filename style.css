@@ -324,3 +324,5 @@ h2+p{margin-top:.7rem}
   .bar .btn{padding-inline:1.1rem}
 }
 @media(max-width:47rem){.stars{display:none}}
+/* pages grow with their text, so nothing is cut off at in-between widths */
+.book{align-items:stretch}.leaf{overflow:clip}

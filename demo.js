@@ -61,7 +61,7 @@
   ev.forEach((b) => b.addEventListener("click", () => { press(ev, b); $$(".events li").forEach((l) => { l.hidden = b.dataset.e !== "all" && !l.dataset.k.split(" ").includes(b.dataset.e); }); }));
 
   /* magazine */
-  const book = $("#book"), leaves = $$(".leaf", book), N = leaves.length, wide = matchMedia("(min-width:48rem)");
+  const book = $("#book"), leaves = $$(".leaf", book), N = leaves.length, wide = matchMedia("(min-width:56rem)");
   let at = 0;
   const go = (i, dir) => {
     i = Math.max(0, Math.min(N - 1, i));
