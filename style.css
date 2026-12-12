@@ -329,3 +329,17 @@ h2+p{margin-top:.7rem}
 .book.solo,.book.single{grid-template-columns:minmax(0,1fr)}
 .leaf,.book.single .leaf{aspect-ratio:auto;min-width:0;min-height:clamp(34rem,56vw,41rem);overflow:clip}
 .leaf.cover,.book.single .leaf.cover{min-height:0}.leaf.cover svg{height:auto}
+/* sample reservation request */
+#rq>.note{margin-bottom:1.8rem}
+.agree{border-top:1px solid var(--bark);padding-top:1.5rem}
+.agree .rule{border:1px solid var(--bark)}
+.finder output a{white-space:nowrap}
+.done h2:focus{outline:none}
+.mail{border:2px solid var(--bark);padding:1.2rem 1.3rem;min-width:0}
+.mail dl{margin:.6rem 0 1rem;font-family:var(--ui)}
+.mail dl div{display:grid;grid-template-columns:8.5rem minmax(0,1fr);gap:.2rem 1rem;padding:.4rem 0;border-bottom:1px solid var(--bark)}
+.mail dt{color:var(--soft)}.mail dd{margin:0;font-weight:650;white-space:pre-line;overflow-wrap:anywhere}
+.mail p{font-size:.98rem}
+@media(max-width:30rem){.mail dl div{grid-template-columns:minmax(0,1fr);gap:0}}
+.bill.inline{display:none;position:static;margin-bottom:1.8rem}
+@media(max-width:60rem){.bill.inline{display:block}.bill.beside{display:none}}
