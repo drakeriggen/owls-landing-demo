@@ -343,3 +343,11 @@ h2+p{margin-top:.7rem}
 @media(max-width:30rem){.mail dl div{grid-template-columns:minmax(0,1fr);gap:0}}
 .bill.inline{display:none;position:static;margin-bottom:1.8rem}
 @media(max-width:60rem){.bill.inline{display:block}.bill.beside{display:none}}
+/* photos in the sample magazine, kept near their real size because the originals are small */
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:1rem .8rem;width:100%;max-width:22rem;margin:.2rem 0 0}
+.shot{margin:0;min-width:0}
+.shot img{display:block;width:100%;height:auto;aspect-ratio:5/3;object-fit:cover}
+.shot.wide{grid-column:1/-1}.shot.wide img{aspect-ratio:3/2}
+.shot.low img{object-position:50% 100%}.shot.high img{object-position:50% 0}
+.shot figcaption{font:500 .95rem/1.4 var(--ui);color:var(--soft);padding-top:.4rem}
+.solo-shot{max-width:17rem;margin:.3rem 0 .4rem}.solo-shot img{aspect-ratio:267/155}
